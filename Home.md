@@ -1,1 +1,3 @@
-**Welcome to the Survival Fly Plugin wiki!**
+**Welcome to the FlyUtility Plugin wiki!**
+
+Best Fly Utility plugin that's available on spigot/bukkit!
